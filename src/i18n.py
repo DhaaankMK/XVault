@@ -1,0 +1,33 @@
+LANG = ["pt"]
+_T = {
+ "next": ("Continuar", "Continue"), "hello": ("Olá! Este é o X-Vault.", "Hi! This is X-Vault."),
+ "what": ("Um cofre no seu PC. Tudo que entra é criptografado e só abre com a sua senha.", "A vault on your PC. Everything inside is encrypted and only opens with your password."),
+ "name": ("Como posso te chamar?", "What should I call you?"),
+ "pwt": ("Crie sua senha mestra", "Create your master password"),
+ "pwi": ("Mínimo de 10 caracteres. Uma frase longa é ótima. Se esquecer, não há recuperação.", "At least 10 characters. A long phrase works great. There is no recovery if you forget it."),
+ "pw": ("Senha", "Password"), "pw2": ("Repita a senha", "Repeat password"),
+ "badpw": ("Use 10+ caracteres e repita igual.", "Use 10+ characters and repeat it exactly."),
+ "wheret": ("Onde guardar o cofre?", "Where should the vault live?"),
+ "wherei": ("Posso esconder em uma pasta discreta ou você escolhe o local. Os arquivos entram em Imagens, Sons, Vídeos e Documentos.", "I can hide it in a discreet folder, or you pick the place. Files are sorted into Images, Sounds, Videos and Documents."),
+ "auto": ("Esconder automaticamente", "Hide automatically"), "pick": ("Escolher local", "Choose location"),
+ "welcome": ("Boas-vindas, {}!", "Welcome, {}!"), "enter": ("Abrir cofre", "Open vault"),
+ "wrong": ("Senha incorreta.", "Wrong password."), "wait": ("Aguarde {}s.", "Wait {}s."),
+ "add": ("+ Arquivos", "+ Files"), "addd": ("+ Pasta do PC", "+ PC folder"),
+ "newf": ("Nova pasta", "New folder"), "newt": ("Novo texto", "New text"),
+ "exp": ("Extrair", "Extract"), "ren": ("Renomear", "Rename"), "del": ("Apagar", "Delete"),
+ "set": ("Ajustes", "Settings"), "lock": ("Trancar", "Lock"), "save": ("Salvar", "Save"),
+ "drop": ("Arraste arquivos para uma pasta. Sem pasta escolhida, eu organizo pelo tipo.", "Drag files onto a folder. With no folder chosen, I sort them by type."),
+ "size": ("Tamanho", "Size"), "ask": ("Nome:", "Name:"),
+ "wipeq": ("Apagar os originais do PC com DoD 5220.22-M? Não dá para desfazer.", "Erase the originals from your PC with DoD 5220.22-M? This cannot be undone."),
+ "delq": ("Apagar para sempre: {}?", "Delete forever: {}?"),
+ "done": ("Pronto!", "Done!"), "busy": ("Trabalhando...", "Working..."),
+ "lang": ("Idioma", "Language"), "idle": ("Bloqueio automático (min)", "Auto-lock (min)"),
+ "zoom": ("Tamanho da interface", "Interface size"), "chpw": ("Trocar senha", "Change password"),
+ "old": ("Senha atual:", "Current password:"), "new": ("Nova senha (10+):", "New password (10+):"),
+ "panic": ("Destruir cofre", "Destroy vault"),
+ "panicq": ("Destruir o cofre e TUDO dentro dele? Irreversível.", "Destroy the vault and EVERYTHING in it? Irreversible."),
+ "img": ("Imagens", "Images"), "snd": ("Sons", "Sounds"), "vid": ("Videos", "Videos"),
+ "doc": ("Documentos", "Documents"), "etc": ("Outros", "Others"),
+}
+def t(key, *a):
+    return _T[key][LANG[0] == "en"].format(*a)
